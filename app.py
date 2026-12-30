@@ -6,7 +6,7 @@ from groq import Groq
 app = Flask(__name__)
 
 MODEL_NAME = "openai/gpt-oss-20b"
-SYSTEM_PROMPT = "You are Jaswanth's GPT, a helpful, clear, and friendly AI assistant."
+SYSTEM_PROMPT = "You are ANUSHKA's GPT, a helpful, clear, and friendly AI assistant."
 
 
 @app.route("/")
